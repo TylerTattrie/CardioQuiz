@@ -9,56 +9,36 @@
 </head>
 <body>
   <main class="app-shell">
-    <header class="topbar">
-      <div class="brand-mark" aria-hidden="true">♥</div>
-      <div><p class="eyebrow">PCP STUDY TOOL</p><h1>Cardiovascular Quiz</h1></div>
-    </header>
-
+    <header class="topbar"><div class="brand-mark" aria-hidden="true">♥</div><div><p class="eyebrow">PCP STUDY TOOL</p><h1>Cardiovascular Quiz</h1></div></header>
     <section id="start-screen" class="panel start-panel">
-      <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
-      <h2>Ready to review?</h2>
+      <p class="eyebrow">TEST YOUR KNOWLEDGE</p><h2>Ready to review?</h2>
       <p class="muted">Work through one multiple-choice question at a time. After each answer, you'll see whether you were right and why.</p>
-      <div class="start-stats">
-        <div><strong id="total-count">154</strong><span>questions</span></div>
-        <div><strong>1</strong><span>at a time</span></div>
-        <div><strong>↻</strong><span>retry missed</span></div>
-      </div>
-      <button id="start-button" class="primary-button">Start quiz <span>→</span></button>
+      <div class="start-stats"><div><strong id="total-count">154</strong><span>core questions</span></div><div><strong>1</strong><span>at a time</span></div><div><strong>↻</strong><span>retry missed</span></div></div>
+      <button id="start-button" class="primary-button">Start core quiz <span>→</span></button>
+      <div class="pack-divider"><span>OR ADD MORE PRACTICE</span></div>
+      <button id="pack-button" class="pack-button" type="button">
+        <span class="pack-art" id="booster-pack" aria-hidden="true"><span class="pack-card back"></span><span class="pack-card front"><i>♥</i><b>PCP</b><small>STUDY CARDS</small><em>58 CARDS</em></span><span class="tear-line"></span><span class="foil-flap"></span></span>
+        <span class="pack-copy"><strong>Examplify Quiz Expansion Pack</strong><small>Open the pack to mix <span id="pack-count">58</span> extra questions into the quiz.</small><span class="pack-cta">Rip open pack <b>↗</b></span></span>
+      </button>
+      <p id="pack-status" class="pack-status" aria-live="polite"></p>
     </section>
-
     <section id="quiz-screen" class="panel quiz-panel" hidden>
-      <div class="quiz-topline">
-        <span id="question-counter" class="eyebrow">QUESTION 1 OF 154</span>
-        <span class="score-pills"><span class="right-pill">✓ <b id="right-count">0</b></span><span class="wrong-pill">✕ <b id="wrong-count">0</b></span></span>
-      </div>
+      <div class="quiz-topline"><span id="question-counter" class="eyebrow">QUESTION 1 OF 154</span><span class="score-pills"><span class="right-pill">✓ <b id="right-count">0</b></span><span class="wrong-pill">✕ <b id="wrong-count">0</b></span></span></div>
       <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
-      <h2 id="question-text" class="question-text"></h2>
-      <div id="answer-list" class="answer-list"></div>
-      <div id="feedback" class="feedback" hidden aria-live="polite">
-        <div class="feedback-heading"><span id="feedback-icon"></span><strong id="feedback-title"></strong></div>
-        <p id="feedback-explanation"></p>
-        <p id="correct-answer" class="correct-answer" hidden></p>
-      </div>
-      <div class="quiz-footer"><span id="answered-count" class="muted small">0 answered</span><button id="next-button" class="primary-button" disabled>Next question <span>→</span></button></div>
+      <div class="question-meta"><span id="source-badge" class="source-badge" hidden>✦ EXAMPLIFY</span></div>
+      <h2 id="question-text" class="question-text"></h2><div id="answer-list" class="answer-list"></div>
+      <div id="feedback" class="feedback" hidden aria-live="polite"><div class="feedback-heading"><span id="feedback-icon"></span><strong id="feedback-title"></strong></div><p id="feedback-explanation"></p><p id="correct-answer" class="correct-answer" hidden></p></div>
+      <p id="unanswered-note" class="unanswered-note" aria-live="polite"></p>
+      <div class="quiz-footer"><span id="answered-count" class="muted small">0 of 154 answered</span><button id="next-button" class="primary-button" disabled>Next question <span>→</span></button></div>
+      <div class="question-index"><div class="index-heading"><strong>Question navigator</strong><span class="muted small">Green = correct · Red = incorrect</span></div><div id="question-nav" class="question-nav" aria-label="Navigate between questions"></div></div>
     </section>
-
     <section id="results-screen" class="panel results-panel" hidden>
-      <p class="eyebrow">QUIZ COMPLETE</p>
-      <div class="result-icon">✓</div>
-      <h2>Your results</h2>
-      <p id="result-message" class="muted"></p>
+      <p class="eyebrow">QUIZ COMPLETE</p><div class="result-icon">✓</div><h2>Your results</h2><p id="result-message" class="muted"></p>
       <div class="score-display"><strong id="final-percent">0%</strong><span>final score</span></div>
       <div class="result-breakdown"><div><strong id="final-right">0</strong><span>Correct</span></div><div><strong id="final-wrong">0</strong><span>Incorrect</span></div><div><strong id="final-total">0</strong><span>Total</span></div></div>
-      <div class="result-actions">
-        <button id="restart-button" class="primary-button">Restart quiz</button>
-        <button id="shuffle-button" class="secondary-button">↻ Restart & shuffle</button>
-        <button id="wrong-button" class="secondary-button">Retry missed questions</button>
-      </div>
-      <p id="wrong-note" class="muted small"></p>
+      <div class="result-actions"><button id="restart-button" class="primary-button">Restart quiz</button><button id="shuffle-button" class="secondary-button">↻ Restart & shuffle</button><button id="wrong-button" class="secondary-button">Retry missed questions</button></div><p id="wrong-note" class="muted small"></p>
     </section>
     <footer>Made for studying · Your progress stays in this session only</footer>
   </main>
-  <script src="questions.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+  <script src="questions.js"></script><script src="expansion.js"></script><script src="app.js"></script>
+</body></html>
