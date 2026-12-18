@@ -543,7 +543,7 @@ window.EXAMPLIFY_QUESTIONS = [
     ],
     "answer": "A",
     "source": "examplify",
-    "explanation": "The quiz marks aortic aneurysm as the exception. Nitroglycerin can lower blood pressure and reduce cardiac workload, so it is not appropriate in a presentation where that effect may be harmful; follow local protocols and contraindications."
+    "explanation": "Nitroglycerin can lower blood pressure and reduce cardiac workload, so it is not appropriate in a presentation where that effect may be harmful."
   },
   {
     "id": "examplify-22",
@@ -1089,7 +1089,7 @@ window.EXAMPLIFY_QUESTIONS = [
     ],
     "answer": "B",
     "source": "examplify",
-    "explanation": "The free edges of the atrioventricular valve leaflets are tethered by chordae tendineae to papillary muscles. The listed answer identifies the papillary muscle anchors."
+    "explanation": "The free edges of the atrioventricular valve leaflets are tethered by chordae tendineae to papillary muscles."
   },
   {
     "id": "examplify-43",
@@ -1458,7 +1458,7 @@ window.EXAMPLIFY_QUESTIONS = [
   {
     "id": "examplify-57",
     "number": 57,
-    "question": "The heart innervated by:",
+    "question": "The heart is innervated by:",
     "options": [
       {
         "letter": "A",

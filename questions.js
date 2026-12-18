@@ -3848,5 +3848,30 @@ window.QUIZ_QUESTIONS = [
     "answer": "A",
     "explanation": "A pericardial friction rub is caused by inflamed pericardial layers rubbing against each other and is associated with pericarditis.",
     "sourceIncomplete": false
+  },  
+  {
+    "number": 155,
+    "question": "What is the best song for chest compressions",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Probably Baby Shark"
+      },
+      {
+        "letter": "B",
+        "text": "Most likely Baby Shark"
+      },
+      {
+        "letter": "C",
+        "text": "Maybe Baby Shark"
+      },
+      {
+        "letter": "D",
+        "text": "Definitely Baby Shark"
+      }
+    ],
+    "answer": "D",
+    "explanation": "There is no debate.",
+    "sourceIncomplete": false
   }
 ];
